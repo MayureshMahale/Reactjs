@@ -6,6 +6,7 @@
 }
 html,
 body {
+    
     height: 100%;
     width: 100%;
 }
@@ -13,7 +14,7 @@ body {
 .parent{
   min-height: 100vh;
   width: 100%;
-  background-color: #111;
+  background-color: #615c5c;
   padding: 30px;
   display: flex;
   gap: 30px;
