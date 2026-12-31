@@ -4,8 +4,10 @@ import Page1Content from "./Page1Content"
 
 const Section1 = () => {
   return (
-    <Navbar />,
+    <>
+    <Navbar />       
     <Page1Content />
+    </>
   )
 }
 
