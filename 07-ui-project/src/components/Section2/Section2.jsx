@@ -1,8 +1,8 @@
 
 const Section2 = () => {
   return (
-    <div className='h-screen w-full bg-gray-400'>Section2</div>
+    <div className='h-screen w-full bg-white'></div>
   )
 }
 
-export default Section2
+export default Section2  

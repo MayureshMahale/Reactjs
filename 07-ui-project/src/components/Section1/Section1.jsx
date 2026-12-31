@@ -1,9 +1,12 @@
+import Navbar from "./Navbar"
+import Page1Content from "./Page1Content"
 
 
 const Section1 = () => {
   return (
-    <div className='h-screen w-full bg-blue-300'>Section1</div>
+    <Navbar />,
+    <Page1Content />
   )
 }
 
-export default Section1
+export default Section1  
