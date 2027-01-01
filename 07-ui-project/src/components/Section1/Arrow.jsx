@@ -1,13 +1,10 @@
 
-import { ArrowUpRight } from 'lucide-react';
-
 const Arrow = () => {
-  return (
-    
+    return (
         <div className='text-9xl'>
-            <ArrowUpRight className='w-10 h-10' />
+            <i className="ri-arrow-right-up-line"></i>
         </div>
-  )
+    )
 }
 
 export default Arrow
